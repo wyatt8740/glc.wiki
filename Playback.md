@@ -18,8 +18,10 @@ To play audio, execute
 
     glc-play [stream file] -a 1 -o - | mplayer -demuxer lavf -
 
-Using fifos it is possible to play both streams simultaneously. mkfifo audio.fifo mkfifo video.fifo
+Using FIFO's, it is possible to play both streams simultaneously.
 ```
+mkfifo audio.fifo mkfifo video.fifo
+
 glc-play [stream file] -o audio.fifo -a 1 &
 glc-play [stream file] -o video.fifo -y 1 &
 
