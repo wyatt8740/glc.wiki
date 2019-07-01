@@ -1,4 +1,4 @@
-## # Developer information
+# Developer information
 ## Modules
 
 **glc** consists of main application (_glc_), optional support code (_glc-support_), thread-safe buffer library (_packetstream_) and a library for doing magic with ELF (_elfhacks_). _glc_, _packetstream_ and _elfhacks_ are licenced under zlib-style licence. _glc-support_ has currently code licenced under GPL.
