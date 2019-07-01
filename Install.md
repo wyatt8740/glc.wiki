@@ -3,6 +3,7 @@
 ## WARNING. This wiki contains almost exclusively information from the original wiki, now dead, which was last updated on 30 November 2013.
 #### Apart from one section under 'Ubuntu' where some information was blatantly wrong, out of date, and misleading, I have made no attempt to update this page apart from getting the markdown to match the original wiki's.
 #### I make no guarantee that any of this advice is accurate, factual, or is a healthy part of any balanced breakfast.
+#### Additionally, I'd recommend reading [[Develop|Develop]] instead of this, if you just want to build the source code.
 #### --Wyatt Ward, 2019.
 
 ### Gentoo
