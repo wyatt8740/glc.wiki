@@ -12,9 +12,9 @@ Main application is divided into **glc libraries** (video capturing, processing 
 Git is preferred way to acquire source code for development purposes.
 ```
 git clone git://github.com/wyatt8740/glc.git
-git clone git://github.com/nullkey/glc-support.git
-git clone git://github.com/nullkey/packetstream.git
-git clone git://github.com/nullkey/elfhacks.git
+git clone git://github.com/wyatt8740/glc-support.git
+git clone git://github.com/wyatt8740/packetstream.git
+git clone git://github.com/wyatt8740/elfhacks.git
 ```
 ## Required libraries
 
